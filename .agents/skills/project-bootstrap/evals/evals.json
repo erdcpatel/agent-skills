@@ -1,0 +1,58 @@
+{
+  "skill_name": "project-bootstrap",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a new Python library called 'textutils' for common text processing functions like slugify, truncate, and word count",
+      "expected_output": "A complete Python library project with src/textutils layout, pyproject.toml, tests, README, and .gitignore. Should include sample implementations of the requested functions.",
+      "should_trigger": true,
+      "assertions": [
+        "Project directory 'textutils' is created",
+        "src/textutils/__init__.py exists",
+        "pyproject.toml contains project name 'textutils'",
+        "At least one test file exists in tests/",
+        "README.md contains setup instructions",
+        ".gitignore includes Python patterns"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I need a FastAPI app for managing a book collection — I want to track title, author, ISBN, and read status",
+      "expected_output": "A FastAPI project with Book model, CRUD routes, tests, Dockerfile, and README with API documentation.",
+      "should_trigger": true,
+      "assertions": [
+        "app/main.py exists with FastAPI app instance",
+        "app/models.py contains Book-related Pydantic models",
+        "Route file exists with CRUD endpoints",
+        "requirements.txt or pyproject.toml includes fastapi",
+        "README includes curl examples"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Set up a data pipeline project called 'sales-etl' that will process CSV sales data",
+      "expected_output": "A data pipeline project with ingest, transform, validate modules, config file, and test structure.",
+      "should_trigger": true,
+      "assertions": [
+        "pipeline/ directory exists with Python modules",
+        "configs/default.yaml exists",
+        "tests/ directory has at least one test file",
+        "pyproject.toml includes polars as dependency"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Can you fix the bug in line 42 of my existing server.py file?",
+      "expected_output": "Should NOT trigger project-bootstrap. This is about fixing existing code, not creating a new project.",
+      "should_trigger": false,
+      "assertions": []
+    },
+    {
+      "id": 5,
+      "prompt": "What's the best way to structure a Python project?",
+      "expected_output": "Should NOT trigger project-bootstrap. This is a conceptual question, not a request to generate a project.",
+      "should_trigger": false,
+      "assertions": []
+    }
+  ]
+}

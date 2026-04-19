@@ -1,0 +1,21 @@
+id,name,email,department,title,salary,hire_date,location,status
+1,Alice Johnson,alice.j@company.com,Engineering,Senior Engineer,125000,2020-03-15,New York,active
+2,Bob Smith,,Sales,Sales Rep,65000,2021-07-22,Chicago,active
+3,Carol Davis,carol.d@company.com,Engineering,Staff Engineer,155000,2018-11-03,San Francisco,active
+4,Dave Wilson,dave.w@company.com,Marketing,Marketing Manager,95000,2019-06-10,New York,active
+5,Eve Brown,,Engineering,Junior Engineer,78000,2023-01-15,Remote,active
+6,Frank Lee,frank.l@company.com,Sales,Sales Manager,110000,2017-04-20,Chicago,active
+7,Grace Kim,grace.k@company.com,Engineering,Senior Engineer,130000,2020-08-01,San Francisco,active
+8,Hank Miller,,Marketing,Marketing Analyst,72000,2022-09-12,New York,active
+9,Iris Chen,iris.c@company.com,Engineering,Principal Engineer,185000,15/02/2016,San Francisco,active
+10,Jack Taylor,jack.t@company.com,Sales,Sales Rep,62000,2023-05-30,Remote,active
+11,Kate Wang,kate.w@company.com,Engineering,Senior Engineer,128000,2020-12-01,New York,active
+12,Leo Patel,,Engineering,Junior Engineer,75000,2024-01-10,Remote,active
+13,Maya Rodriguez,maya.r@company.com,Marketing,VP Marketing,175000,2015-03-22,New York,active
+14,Nick Foster,,Sales,Sales Rep,58000,2023-11-15,Chicago,inactive
+15,Olivia Park,olivia.p@company.com,Engineering,Staff Engineer,150000,2019-02-28,San Francisco,active
+16,Pete Clark,pete.c@company.com,Sales,Sales Director,140000,06-2018-01,Chicago,active
+17,Quinn Adams,,Engineering,Senior Engineer,135000,2021-04-15,Remote,active
+18,Rita Gomez,rita.g@company.com,Marketing,Marketing Analyst,70000,2022-06-20,New York,active
+19,Sam Hughes,sam.h@company.com,Engineering,Junior Engineer,999999,2024-03-01,San Francisco,active
+20,Tina Brooks,tina.b@company.com,Sales,Sales Rep,61000,2023-08-10,Remote,active

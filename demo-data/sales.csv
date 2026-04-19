@@ -1,0 +1,26 @@
+date,product,category,region,units_sold,unit_price,revenue,cost,salesperson
+2025-01-15,Widget Pro,Electronics,North,150,29.99,4498.50,2250.00,Alice
+2025-01-22,Gadget X,Electronics,South,85,49.99,4249.15,2125.00,Bob
+2025-02-03,Widget Pro,Electronics,East,200,29.99,5998.00,3000.00,Carol
+2025-02-18,Office Chair,Furniture,North,30,199.99,5999.70,3600.00,Alice
+2025-03-01,Gadget X,Electronics,West,120,49.99,5998.80,3000.00,Dave
+2025-03-15,Desk Lamp,Furniture,South,75,34.99,2624.25,1125.00,Bob
+2025-04-02,Widget Pro,Electronics,North,180,29.99,5398.20,2700.00,Alice
+2025-04-20,Standing Desk,Furniture,East,25,349.99,8749.75,5250.00,Carol
+2025-05-05,Gadget X,Electronics,West,95,49.99,4749.05,2375.00,Dave
+2025-05-18,Widget Pro,Electronics,South,160,29.99,4798.40,2400.00,Bob
+2025-06-01,Desk Lamp,Furniture,North,110,34.99,3848.90,1650.00,Alice
+2025-06-15,Office Chair,Furniture,West,45,199.99,8999.55,5400.00,Dave
+2025-07-03,Standing Desk,Furniture,East,35,349.99,12249.65,7350.00,Carol
+2025-07-20,Widget Pro,Electronics,North,220,29.99,6597.80,3300.00,Alice
+2025-08-01,Gadget X,Electronics,South,140,49.99,6998.60,3500.00,Bob
+2025-08-18,Desk Lamp,Furniture,West,65,34.99,2274.35,975.00,Dave
+2025-09-05,Widget Pro,Electronics,East,175,29.99,5248.25,2625.00,Carol
+2025-09-22,Office Chair,Furniture,North,55,199.99,10999.45,6600.00,Alice
+2025-10-01,Standing Desk,Furniture,South,20,349.99,6999.80,4200.00,Bob
+2025-10-15,Gadget X,Electronics,West,110,49.99,5498.90,2750.00,Dave
+2025-11-03,Widget Pro,Electronics,North,250,29.99,7497.50,3750.00,Alice
+2025-11-20,Desk Lamp,Furniture,East,90,34.99,3149.10,1350.00,Carol
+2025-12-01,Office Chair,Furniture,South,60,199.99,11999.40,7200.00,Bob
+2025-12-15,Standing Desk,Furniture,West,40,349.99,13999.60,8400.00,Dave
+2025-12-28,Widget Pro,Electronics,North,300,27.99,8397.00,4500.00,Alice

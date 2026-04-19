@@ -1,0 +1,35 @@
+# Pipeline Configuration Template
+#
+# Copy this template and customize for your pipeline.
+# Each transform is applied sequentially to the data.
+
+pipeline:
+  name: "my-pipeline"
+  description: "Describe what this pipeline does"
+  source: "path/to/input.csv"
+
+transforms:
+  # Remove rows with null values in critical columns
+  - type: drop_nulls
+    columns: ["id", "name"]
+
+  # Rename columns for clarity
+  # - type: rename
+  #   mapping:
+  #     old_name: new_name
+
+  # Filter rows by condition
+  # - type: filter
+  #   column: "status"
+  #   operator: "=="        # ==, !=, >, >=, <, <=, contains
+  #   value: "active"
+
+  # Add computed columns
+  # - type: add_column
+  #   name: "profit"
+  #   expression: "revenue - cost"
+
+  # Sort the output
+  - type: sort
+    by: "id"
+    descending: false
